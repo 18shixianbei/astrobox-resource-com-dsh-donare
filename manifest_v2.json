@@ -19,7 +19,23 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "github",
+      "url": "https://github.com/18shixianbei/donare-miband",
+      "icon": "github-logo"
+    },
+    {
+      "title": "版权参考",
+      "url": "https://note.com/shino8504/n/n0f76f35f7a63",
+      "icon": "book-open"
+    },
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/FBS1aQHMOY",
+      "icon": "chat"
+    }
+  ],
   "downloads": {
     "xmb10p": {
       "version": "1.0.0",
